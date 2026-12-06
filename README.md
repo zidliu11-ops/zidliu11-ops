@@ -1,38 +1,42 @@
 # 你好，我是林深 · 极简效率工坊 👋
 
-专注打造 **100% 浏览器纯本地、零隐私上传、开箱即用** 的中文效率工具，以及面向制造/外贸企业的 **WebGL 3D 在线定制与 AI 自动化工作流（n8n / RAG / Python）**。
+专注打造 **100% 浏览器纯本地、零隐私上传、断网可用** 的中文效率工具，以及 **Agent Skills / n8n 办公自动化 / WebGL 3D 定制开发**。
 
-> 🌐 **工坊总控主页**：https://zidliu11-ops.github.io/  
+> 🌐 **工坊总控主页（全部 8 款工具汇总）**：https://zidliu11-ops.github.io/  
 > ⭐ **已入选 6.25 万 Star [《中国独立开发者项目列表》](https://github.com/1c7/chinese-independent-developer)**
 
 ---
 
-## 🛠️ 免费在线工具与开源项目（全部免登录、点开即用）
+## 🛠️ 免费在线工具与开源项目（全部免登录、断网可用、MIT 开源）
 
 | 项目名称 | 核心能力 | 在线体验 | 开源仓库 |
 | :--- | :--- | :--- | :--- |
-| **🧾 票汇 Pro v1.3** | 国税数电票 **PDF / OFD / XML** 纯本地批量解析、自动查重标红、一键导出财务三表 Excel 与 A4 双拼/四拼裁剪打印 PDF（GitHub Actions 8/8 自动单测） | **[立即免费试用 ↗](https://zidliu11-ops.github.io/piaohui/)** | [piaohui](https://github.com/zidliu11-ops/piaohui) (MIT) |
-| **🃏 红薯卡 CardCraft** | 41KB 零依赖原生 Canvas，Markdown 一键生成 1080×1440 3:4 杂志风高清知识卡片，中英防断词智能分页，基础导出免费无水印 | **[立即免费试用 ↗](https://zidliu11-ops.github.io/cardcraft/)** | [cardcraft](https://github.com/zidliu11-ops/cardcraft) |
-| **💎 CrystalCraft Studio v2.0** | Three.js PBR 物理折射 K9 光学水晶 360° 在线打样 + 工厂 BOM/CBM 阶梯报价 PDF + Shopify CSV + n8n JSON | **[在线 3D 体验 ↗](https://zidliu11-ops.github.io/crystal-ai-demo/)** | [crystal-ai-demo](https://github.com/zidliu11-ops/crystal-ai-demo) |
-| **⚙️ TwinCraft 3D** | 工业离心泵 8 部件 3D 爆炸拆装、点击查 BOM/SOP、轴承超温红光物理告警 + 原生 6 秒 WebM 录屏导出 | **[在线 3D 体验 ↗](https://zidliu11-ops.github.io/twincraft-3d/)** | [twincraft-3d](https://github.com/zidliu11-ops/twincraft-3d) |
-| **⚡ 5 合 1 外贸 AI n8n 工作流** | 询盘自动 BOM 报价进钉钉、Shopify/国际站批量上架、17TRACK 物流异常预警、海外 B 端开发信、社媒排期 | **[下载 JSON ↗](https://github.com/zidliu11-ops/export-ai-n8n-workflows)** | [export-ai-n8n-workflows](https://github.com/zidliu11-ops/export-ai-n8n-workflows) |
+| **🧮 2026 年终奖税坑 & 裁员 N+1 精算台** | 单独计税 vs 合并计税对比、6 大「多发 1 元少拿数万」跳档红警、N+1/2N/未休年假精算 + 1080×1440 脱敏分享账单 PNG | **[立即在线精算 ↗](https://zidliu11-ops.github.io/bonus2026/)** | [studio-hub](https://github.com/zidliu11-ops/zidliu11-ops.github.io) (MIT) |
+| **🧾 票汇 Pro v1.4** | 国税数电票 **PDF / OFD / XML** + JPG/PNG 票据纯本地批量解析、购销税号提取、自动查重、JSZip 一键规范重命名打包、财务三表 Excel 与 A4 双拼打印（10/10 CI 单测绿勾） | **[立即免费试用 ↗](https://zidliu11-ops.github.io/piaohui/)** | [piaohui](https://github.com/zidliu11-ops/piaohui) (MIT) |
+| **📋 企业多部门报表自动填充器** | 专为内网/限权办公环境打造：单文件 `Network = 0`，`{{字段}}` 模板 + CSV/Excel 批量生成与下载 | **[立即免费试用 ↗](https://zidliu11-ops.github.io/report-autofill/)** | [studio-hub](https://github.com/zidliu11-ops/zidliu11-ops.github.io) (MIT) |
+| **🤖 中国企业办公 Agent Skills 套件** | 零外部依赖 Python Skills：国税电子发票解析（`cn-einvoice-skill`）+ 飞书/钉钉加签 Webhook 推送（`feishu-dingtalk-webhook-skill`），12/12 单测通过 | **[查看 Skills ↗](https://github.com/zidongliu11-web/china-ops-skills)** | [china-ops-skills](https://github.com/zidongliu11-web/china-ops-skills) (MIT) |
+| **🃏 红薯卡 CardCraft v1.2** | 零依赖原生 Canvas，Markdown 一键生成 1080×1440 3:4 杂志风高清知识卡片，中英防断词智能分页，基础导出免费无水印 | **[立即免费试用 ↗](https://zidliu11-ops.github.io/cardcraft/)** | [cardcraft](https://github.com/zidliu11-ops/cardcraft) (MIT) |
+| **💎 CrystalCraft Studio v2.0** | Three.js PBR 物理折射 K9 光学水晶 360° 在线打样 + 工厂 BOM/CBM 阶梯报价 PDF + Shopify CSV + n8n JSON | **[在线 3D 体验 ↗](https://zidliu11-ops.github.io/crystal-ai-demo/)** | [crystal-ai-demo](https://github.com/zidliu11-ops/crystal-ai-demo) (MIT) |
+| **⚙️ TwinCraft 3D** | 工业离心泵 8 部件 3D 爆炸拆装、点击查 BOM/SOP、轴承超温红光物理告警 + 原生 6 秒 WebM 录屏导出 | **[在线 3D 体验 ↗](https://zidliu11-ops.github.io/twincraft-3d/)** | [twincraft-3d](https://github.com/zidliu11-ops/twincraft-3d) (MIT) |
+| **⚡ 5 合 1 外贸 AI n8n 工作流** | 询盘自动 BOM 报价进钉钉、Shopify/国际站批量上架、17TRACK 物流异常预警、海外 B 端开发信、社媒排期 | **[下载 JSON ↗](https://github.com/zidliu11-ops/export-ai-n8n-workflows)** | [export-ai-n8n-workflows](https://github.com/zidliu11-ops/export-ai-n8n-workflows) (MIT) |
 
 ---
 
-## ☕ 支持纯本地无广告开源工具 / 获取 ¥9.9 双工具永久 Pro
+## ☕ 请作者喝杯咖啡 / 获取 ¥9.9 永久 Pro 激活码
 
-如果 **《票汇 Pro》** 或 **《红薯卡 CardCraft》** 帮您省下了宝贵的加班时间，欢迎微信扫码随心请作者喝杯咖啡（**¥1 / ¥5**）：
-- **赞赏满 ¥9.9**：将截图发至 `zid.liu11@gmail.com`，极速回复**双工具通用永久离线 Pro 激活码**（无限批量解析电子发票 + 全部 6 套杂志卡片主题，一次买断无订阅）。
+如果这些免费离线小工具帮您避开了税坑或省下了加班时间，欢迎微信扫码随心赞赏（**¥1 / ¥5 / ¥6.6**）：
+- **赞赏满 ¥9.9**：把截图发至 `zid.liu11@gmail.com`，极速回复**全站通用永久离线 Pro 激活码**（票汇 Pro 无限批量解析+一键规范重命名打包、红薯卡全部杂志主题、一次买断无订阅）。
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/zidliu11-ops/export-ai-n8n-workflows/main/wechat-tip-qr.jpg" width="210" alt="微信赞赏码" />
+  <img src="https://zidliu11-ops.github.io/wechat-tip-qr.jpg" width="210" alt="微信赞赏码" />
 </p>
 
 ---
 
-## 🤝 承接技术定制与企业 AI / 3D 落地（支持 7 天敏捷一期交付）
+## ⚡ 24h 极速技术微单 & 企业定制（透明一口价，先看 Demo 再付）
 
-- **企业 AI 工作流与本地 RAG**：n8n / Dify / Coze 业务自动化、私有化知识库、外贸询盘自动报价进钉钉/企微
-- **Python 批处理与数据工具**：财务/发票/PDF/OFD/Excel 自动化、量化复盘脚本、公开数据采集与可视化看板
-- **WebGL / Three.js 3D 在线定制与数字孪生**：产品 3D 选型打样报价、工业设备爆炸拆装、POD Canvas 设计器
-- **联系合作邮箱**：`zid.liu11@gmail.com`（欢迎发需求，当天出拆解方案与可运行 Demo）
+- **¥50 极速单**：单页前端 Bug 修复 / GitHub Pages 静态部署与 SEO 体检 / 发票或报表脚本小改
+- **¥99 定制单**：专属 Agent Skill / 飞书钉钉 n8n 自动化工作流 / 扫描件发票代整理（¥19.9 起）
+- **¥299 快交付**：24 小时交付纯前端离线小工具 / 企业单页落地页 / 内部报表自动填充模板适配
+- **¥1,500–¥15,000 企业定制**：React/Vite/FastAPI 安全与性能审计、外贸制造 3D 选型报价系统、私有化 AI 自动化流水线
+- **直接发需求至邮箱**：`zid.liu11@gmail.com`（当天出拆解方案与可交互 Demo）
